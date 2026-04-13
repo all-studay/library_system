@@ -1,0 +1,92 @@
+[
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\library_system_gui_autogen\\mocs_compilation.cpp.obj -c D:\\dev\\library_system\\build\\library_system_gui_autogen\\mocs_compilation.cpp",
+  "file": "D:/dev/library_system/build/library_system_gui_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/library_system_gui_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\main.cpp.obj -c D:\\dev\\library_system\\main.cpp",
+  "file": "D:/dev/library_system/main.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\MainWindow.cpp.obj -c D:\\dev\\library_system\\MainWindow.cpp",
+  "file": "D:/dev/library_system/MainWindow.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/MainWindow.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\AddBookDialog.cpp.obj -c D:\\dev\\library_system\\AddBookDialog.cpp",
+  "file": "D:/dev/library_system/AddBookDialog.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/AddBookDialog.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\AddReaderDialog.cpp.obj -c D:\\dev\\library_system\\AddReaderDialog.cpp",
+  "file": "D:/dev/library_system/AddReaderDialog.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/AddReaderDialog.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\BorrowBookDialog.cpp.obj -c D:\\dev\\library_system\\BorrowBookDialog.cpp",
+  "file": "D:/dev/library_system/BorrowBookDialog.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/BorrowBookDialog.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\ReturnBookDialog.cpp.obj -c D:\\dev\\library_system\\ReturnBookDialog.cpp",
+  "file": "D:/dev/library_system/ReturnBookDialog.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/ReturnBookDialog.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\ReaderHistoryDialog.cpp.obj -c D:\\dev\\library_system\\ReaderHistoryDialog.cpp",
+  "file": "D:/dev/library_system/ReaderHistoryDialog.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/ReaderHistoryDialog.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\BookHistoryDialog.cpp.obj -c D:\\dev\\library_system\\BookHistoryDialog.cpp",
+  "file": "D:/dev/library_system/BookHistoryDialog.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/BookHistoryDialog.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\EditBookDialog.cpp.obj -c D:\\dev\\library_system\\EditBookDialog.cpp",
+  "file": "D:/dev/library_system/EditBookDialog.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/EditBookDialog.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\EditReaderDialog.cpp.obj -c D:\\dev\\library_system\\EditReaderDialog.cpp",
+  "file": "D:/dev/library_system/EditReaderDialog.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/EditReaderDialog.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\Book.cpp.obj -c D:\\dev\\library_system\\Book.cpp",
+  "file": "D:/dev/library_system/Book.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/Book.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\Reader.cpp.obj -c D:\\dev\\library_system\\Reader.cpp",
+  "file": "D:/dev/library_system/Reader.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/Reader.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\BorrowRecord.cpp.obj -c D:\\dev\\library_system\\BorrowRecord.cpp",
+  "file": "D:/dev/library_system/BorrowRecord.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/BorrowRecord.cpp.obj"
+},
+{
+  "directory": "D:/dev/library_system/build",
+  "command": "D:\\msys64\\ucrt64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\library_system_gui.dir\\LibraryManager.cpp.obj -c D:\\dev\\library_system\\LibraryManager.cpp",
+  "file": "D:/dev/library_system/LibraryManager.cpp",
+  "output": "CMakeFiles/library_system_gui.dir/LibraryManager.cpp.obj"
+}
+]

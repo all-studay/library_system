@@ -1,0 +1,11 @@
+{
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+  "C_Cpp.default.compilerPath": "D:/msys64/ucrt64/bin/c++.exe",
+  "C_Cpp.default.cppStandard": "c++17",
+  "C_Cpp.default.intelliSenseMode": "windows-gcc-x64",
+  "files.associations": {
+    "*.tcc": "cpp",
+    "*.ipp": "cpp"
+  },
+  "C_Cpp.errorSquiggles": "enabled"
+}

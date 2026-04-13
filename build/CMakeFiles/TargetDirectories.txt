@@ -1,0 +1,5 @@
+D:/dev/library_system/build/CMakeFiles/library_system_gui.dir
+D:/dev/library_system/build/CMakeFiles/edit_cache.dir
+D:/dev/library_system/build/CMakeFiles/rebuild_cache.dir
+D:/dev/library_system/build/CMakeFiles/library_system_gui_autogen_timestamp_deps.dir
+D:/dev/library_system/build/CMakeFiles/library_system_gui_autogen.dir

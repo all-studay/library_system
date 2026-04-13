@@ -1,0 +1,39 @@
+Change Dir: 'D:/dev/library_system/build'
+
+Run Build Command(s): C:/Qt/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 D:/msys64/ucrt64/bin/mingw32-make.exe -f Makefile
+C:\Qt\Tools\CMake_64\bin\cmake.exe -SD:\dev\library_system -BD:\dev\library_system\build --check-build-system CMakeFiles\Makefile.cmake 0
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_progress_start D:\dev\library_system\build\CMakeFiles D:\dev\library_system\build\\CMakeFiles\progress.marks
+D:/msys64/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\Makefile2 all
+mingw32-make[1]: Entering directory 'D:/dev/library_system/build'
+D:/msys64/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\library_system_gui_autogen_timestamp_deps.dir\build.make CMakeFiles/library_system_gui_autogen_timestamp_deps.dir/depend
+mingw32-make[2]: Entering directory 'D:/dev/library_system/build'
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_depends "MinGW Makefiles" D:\dev\library_system D:\dev\library_system D:\dev\library_system\build D:\dev\library_system\build D:\dev\library_system\build\CMakeFiles\library_system_gui_autogen_timestamp_deps.dir\DependInfo.cmake "--color="
+mingw32-make[2]: Leaving directory 'D:/dev/library_system/build'
+D:/msys64/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\library_system_gui_autogen_timestamp_deps.dir\build.make CMakeFiles/library_system_gui_autogen_timestamp_deps.dir/build
+mingw32-make[2]: Entering directory 'D:/dev/library_system/build'
+mingw32-make[2]: Nothing to be done for 'CMakeFiles/library_system_gui_autogen_timestamp_deps.dir/build'.
+mingw32-make[2]: Leaving directory 'D:/dev/library_system/build'
+[  0%] Built target library_system_gui_autogen_timestamp_deps
+D:/msys64/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\library_system_gui_autogen.dir\build.make CMakeFiles/library_system_gui_autogen.dir/depend
+mingw32-make[2]: Entering directory 'D:/dev/library_system/build'
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_depends "MinGW Makefiles" D:\dev\library_system D:\dev\library_system D:\dev\library_system\build D:\dev\library_system\build D:\dev\library_system\build\CMakeFiles\library_system_gui_autogen.dir\DependInfo.cmake "--color="
+mingw32-make[2]: Leaving directory 'D:/dev/library_system/build'
+D:/msys64/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\library_system_gui_autogen.dir\build.make CMakeFiles/library_system_gui_autogen.dir/build
+mingw32-make[2]: Entering directory 'D:/dev/library_system/build'
+mingw32-make[2]: Nothing to be done for 'CMakeFiles/library_system_gui_autogen.dir/build'.
+mingw32-make[2]: Leaving directory 'D:/dev/library_system/build'
+[ 10%] Built target library_system_gui_autogen
+D:/msys64/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\library_system_gui.dir\build.make CMakeFiles/library_system_gui.dir/depend
+mingw32-make[2]: Entering directory 'D:/dev/library_system/build'
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_depends "MinGW Makefiles" D:\dev\library_system D:\dev\library_system D:\dev\library_system\build D:\dev\library_system\build D:\dev\library_system\build\CMakeFiles\library_system_gui.dir\DependInfo.cmake "--color="
+mingw32-make[2]: Leaving directory 'D:/dev/library_system/build'
+D:/msys64/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\library_system_gui.dir\build.make CMakeFiles/library_system_gui.dir/build
+mingw32-make[2]: Entering directory 'D:/dev/library_system/build'
+[ 20%] Building CXX object CMakeFiles/library_system_gui.dir/library_system_gui_autogen/mocs_compilation.cpp.obj
+D:\msys64\ucrt64\bin\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/library_system_gui.dir/includes_CXX.rsp -std=gnu++17 -MD -MT CMakeFiles/library_system_gui.dir/library_system_gui_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\library_system_gui.dir\library_system_gui_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\library_system_gui.dir\library_system_gui_autogen\mocs_compilation.cpp.obj -c D:\dev\library_system\build\library_system_gui_autogen\mocs_compilation.cpp
+mingw32-make[2]: *** [CMakeFiles\library_system_gui.dir\build.make:83: CMakeFiles/library_system_gui.dir/library_system_gui_autogen/mocs_compilation.cpp.obj] Error 1
+mingw32-make[2]: Leaving directory 'D:/dev/library_system/build'
+mingw32-make[1]: *** [CMakeFiles\Makefile2:85: CMakeFiles/library_system_gui.dir/all] Error 2
+mingw32-make[1]: Leaving directory 'D:/dev/library_system/build'
+mingw32-make: *** [Makefile:90: all] Error 2
+
